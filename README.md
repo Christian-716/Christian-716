@@ -1,6 +1,6 @@
-- 👋 Hi, I’m Christian Colon
-- 👀 I’m interested in Video Game development
-- 🌱 I’m currently learning C# in Monogame
+- 👋 Hi, I’m Christian Colon and I recently graduate from The Ohio State University with a Bachelor's of Science studying Computer Science Engineering.
+- 👀 I am passionate about video games and would love to work on them one day
+- 🌱 I’m currently learning how to develop backends with Java and SpringBoot
 - 💞️ I’m looking to collaborate!
 - 📫 How to reach me colonchristian224@gmail.com
 - 😄 Pronouns: He/Him
